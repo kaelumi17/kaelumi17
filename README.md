@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Mahendra
 
-Figma UI/UX Designer & JavaScript Full Stack Developer focusing on responsive web applications, user-centered interfaces, and practical digital solutions. <br>
+UI/UX Designer & JavaScript Full Stack Developer focusing on responsive web applications and practical digital solutions. <br>
 Passionate about problem-solving and crafting seamless user experiences from design to deployment.
 
 ---
