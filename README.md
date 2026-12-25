@@ -1,7 +1,7 @@
 ## 👋 Hi, I'm Mahendra
 
-UI/UX Designer & JavaScript Full Stack Developer focusing on responsive web applications and practical digital solutions. <br>
-Passionate about problem-solving and crafting seamless user experiences from design to deployment.
+UI/UX Designer & Front-End Developer focusing on responsive web applications and intuitive digital interfaces. <br>
+Passionate about problem-solving and turning clean designs into seamless, interactive user experiences.
 
 ---
 
